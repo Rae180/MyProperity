@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "92399659620",
+    "project_id": "x-casing-388411",
+    "storage_bucket": "x-casing-388411.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92399659620:android:ff6cd73b92a9e511994d71",
+        "android_client_info": {
+          "package_name": "com.example.myproperty"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "92399659620-9kirh1t4tpjna8jfgalkjb6h22e2qai1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADAQ0tCkpfDMDBhOsyUfU2Lki7iK_DcB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "92399659620-9kirh1t4tpjna8jfgalkjb6h22e2qai1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
